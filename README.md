@@ -32,12 +32,13 @@ Automatic GitHub deployments are not connected yet: Vercel requires a GitHub Log
 
 ## Content
 
-- `public/index.html`: event copy, dates, prize, and all three candidate task briefs.
+- `public/index.html`: winner announcement, standings, judging methodology, and archived event information and task briefs.
+- `RESULTS.md`: source for the published results copy.
 - `public/styles.css`: responsive layout, colours, and typography.
 - `public/assets/`: partner logos and the original downloadable task PDF.
-- Registration: https://luma.com/6b08hj2b (currently a kick-off waitlist).
+- Archived registration page: https://luma.com/6b08hj2b.
 - Task source: `AI4MetaScience_Hackathon_Tasks.pdf` in this repository. The task requirements and success criteria are summarised on the page; the PDF is also available in full.
 
 Event details were checked against the supplied Luma screenshot and [the Luma event](https://luma.com/6b08hj2b). Partner links: [Stockholm AI](https://www.stockholm.ai/), [AI for Meta-Science](https://ai4metascience.org/), [Sweden AI Factory](https://swedenaifactory.se/), and [Berget AI](https://berget.ai/).
 
-The brief does not specify a submission URL, team-size limits, judging criteria, or participation eligibility. Those are not invented on the site; add confirmed instructions when available. The kick-off waitlist status is static copy and should be updated if registration changes.
+The archived event information preserves the original kick-off waitlist copy for reference; it does not reflect current registration status.

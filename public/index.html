@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8f7f3">
-    <title>AI for Meta-Science Hackathon · Stockholm · 10–17 November 2026</title>
-    <meta name="description" content="Seven days to rethink how science is organised, evaluated, and rewarded. Explore three AI for Meta-Science tasks. Stockholm, 10–17 November 2026.">
+    <title>2026 Results · AI for Meta-Science Hackathon</title>
+    <meta name="description" content="Avinash Ranganath wins the 2026 AI for Meta-Science Hackathon with Onus. See the top three projects and how the judges scored them.">
     <link rel="canonical" href="https://ai4metascience-hackathon.stockholm.ai/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="AI for Meta-Science Hackathon · 10–17 November 2026">
-    <meta property="og:description" content="Build better tools for science. A seven-day hackathon with Stockholm AI, AI for Meta-Science, Sweden AI Factory, and Berget AI.">
+    <meta property="og:title" content="Onus wins the 2026 AI for Meta-Science Hackathon">
+    <meta property="og:description" content="Congratulations to Avinash Ranganath. Meet the top three projects and see how the judges scored them.">
     <meta property="og:url" content="https://ai4metascience-hackathon.stockholm.ai/">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/styles.css">
@@ -19,16 +19,70 @@
     <header class="site-header wrap">
       <a class="wordmark" href="/" aria-label="AI for Meta-Science Hackathon home"><span class="mark" aria-hidden="true">✳</span> AI FOR META-SCIENCE <span class="edition">/ 2026</span></a>
       <nav aria-label="Main navigation">
-        <a href="#tasks">The tasks</a>
-        <a href="#dates">Key dates</a>
-        <a class="nav-register" href="https://luma.com/6b08hj2b">Kick-off <span aria-hidden="true">↗</span></a>
+        <a href="#results">Results</a>
+        <a href="#archive">Event archive</a>
       </nav>
     </header>
 
     <main id="main" class="wrap">
-      <section class="hero" aria-labelledby="hero-title">
+      <section id="results" class="hero" aria-labelledby="results-title">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI for Meta-Science Hackathon · 2026 winner</p>
+        <h1 id="results-title">Onus wins<span class="full-stop">.</span></h1>
+        <div class="hero-bottom">
+          <div>
+            <p class="hero-label">Congratulations to <a href="https://www.linkedin.com/in/avinashranganath/">Avinash Ranganath</a>.</p>
+            <p class="hero-description">Onus checks whether a research paper’s claims are backed by its evidence and code, helping reviewers spot exaggerations, contradictions, and missing support.</p>
+          </div>
+          <a class="button" href="https://www.onuscheck.com/">Explore Onus <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section-grid" aria-labelledby="onus-title">
+        <p class="eyebrow section-label">The winning project</p>
+        <div class="results-copy">
+          <h2 id="onus-title">How Onus checks a claim</h2>
+          <p>Onus extracts claims and finds relevant passages, tables, and code. It verifies references, recalculates numbers and comparisons, and reruns code in a sandbox. Each claim gets one of five verdicts: supported, overstated, untraced, contradicted, or not checkable. Reviewers can click through to the evidence and see what wasn’t checked.</p>
+          <h3>What stood out</h3>
+          <ul>
+            <li><strong>The language model finds evidence; code checks it.</strong> Separating interpretation from computation helps reduce invented citations and arithmetic errors.</li>
+            <li><strong>It catches subtle overclaims.</strong> In <em>Attention Is All You Need</em>, Onus flagged a link between a twelve-hour training claim and state-of-the-art results that actually referred to different model sizes.</li>
+            <li><strong>Fewer flags didn’t mean more reliable flags.</strong> On held-out tests, Onus caught 70–75% of planted errors and flagged about half as many claims as the baseline, but its precision was 67% versus the baseline’s 89%.</li>
+            <li><strong>It looks practical for review, with caveats.</strong> A claim map for a 15-page paper reportedly costs €0.06–€0.12 and takes 5–8 minutes. The tests were small, one author reviewed the AI-drafted labels, and verdicts agreed 84% of the time across repeated runs.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="standings" class="section-grid" aria-labelledby="standings-title">
+        <p class="eyebrow section-label">The standings</p>
+        <div class="results-copy">
+          <h2 id="standings-title">The top three</h2>
+          <p>Just 1.33 points separated the top three projects. Congratulations to the runners-up, too.</p>
+          <ol class="standings">
+            <li>
+              <h3><a href="https://www.onuscheck.com/">Onus</a> <span class="score">91.33 / 100</span></h3>
+              <p>Team Avinash · <a href="https://www.linkedin.com/in/avinashranganath/">Avinash Ranganath</a></p>
+            </li>
+            <li>
+              <h3><a href="https://github.com/arnabfly/llm-proposes-code-proves">The Model Proposes, Code Checks</a> <span class="score">90.67 / 100</span></h3>
+              <p>Team Arnab · <a href="https://www.linkedin.com/in/arnab-barua-081149136/">Arnab Barua</a></p>
+              <p>A language model proposes links between claims and evidence. Deterministic code checks whether the cited evidence exists, whether every number appears in a cited table cell, and whether the stated differences and directions of comparisons are correct.</p>
+            </li>
+            <li>
+              <h3><a href="https://github.com/antoniomangoni/provenance-notebook">Provenance Notebook</a> <span class="score">90.00 / 100</span></h3>
+              <p>Team Forking Paths · <a href="https://www.linkedin.com/in/antoniomangoni/">Antonio Mangoni</a></p>
+              <p>A record of an AI-assisted research task that an outside reviewer can follow: what was planned and why, what was run, what contradicted the plan, and how the plan changed.</p>
+            </li>
+          </ol>
+          <h3>How the judges scored</h3>
+          <p>Five judges scored each entry blind, awarding up to 20 points each for Problem Fit &amp; Impact, Quality &amp; Reliability, Working Prototype, Innovation, and Usability &amp; Potential. Each entry’s final score is the average of the five judges’ totals out of 100. Onus scored particularly well on Problem Fit &amp; Impact and consistently well across the other four criteria.</p>
+        </div>
+      </section>
+
+      <section id="archive" class="hero archive" aria-labelledby="archive-title">
+        <p class="eyebrow">Event archive</p>
+        <h2 id="archive-title">AI for Meta-Science<span class="full-stop">.</span></h2>
+        <p class="archive-note">The hackathon has ended. The original event information and instructions are preserved below for reference.</p>
         <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Stockholm · 10–17 November 2026</p>
-        <h1 id="hero-title">AI for<br>Meta-Science<span class="full-stop">.</span></h1>
         <div class="hero-bottom">
           <div>
             <p class="hero-label">A seven-day hackathon.</p>

@@ -22,7 +22,6 @@ h3{font-size:17px;line-height:1.4;font-weight:600}
 .edition{color:var(--muted);font-weight:400}
 nav{display:flex;gap:28px;font-size:13px}
 nav a{text-decoration:none}
-.nav-register{display:flex;gap:12px}
 .eyebrow{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;font-size:11px;line-height:1.6;font-weight:500}
 .hero{padding:76px 0 66px}
 .hero .eyebrow{display:flex;align-items:center;gap:10px}
@@ -38,6 +37,23 @@ h1{font-size:clamp(64px,8.3vw,104px);line-height:1.02;font-weight:500;letter-spa
 .section-grid{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid var(--line);padding:64px 0}
 .section-grid>div>p:not(.eyebrow):not(.prize-overline){color:var(--muted)}
 .section-label{padding-top:7px;color:var(--muted)}
+.results-copy{max-width:680px}
+.results-copy p,.results-copy li{color:var(--muted)}
+.results-copy h3,.results-copy strong{color:var(--ink)}
+.results-copy h3+p{margin-top:8px}
+.results-copy p+h3{margin-top:26px}
+.results-copy ul{margin:12px 0 0;padding-left:20px}
+.results-copy ul li+li{margin-top:10px}
+.standings{margin:20px 0 26px;padding-left:24px}
+.standings li{padding:16px 0 16px 6px;border-top:1px solid var(--line)}
+.standings li:last-child{border-bottom:1px solid var(--line)}
+.standings h3{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
+.standings p+p{margin-top:8px}
+.score{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);font-size:12px;white-space:nowrap}
+.archive{border-top:1px solid var(--line)}
+.archive h2{margin:14px 0}
+.archive-note{color:var(--muted);margin-bottom:24px}
+.archive .hero-bottom{margin-top:9px}
 .intro h2{font-size:34px}
 .intro p{max-width:640px}
 .tasks{padding:64px 0;border-top:1px solid var(--line)}
